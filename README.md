@@ -1,108 +1,67 @@
-# 🕷️ Web Scraper
+🕷️ Lead Extractor Bot (DataFlow Automation)
+📌 Overview
 
----
+Lead Extractor Bot is an automated Python tool that extracts structured data from websites and transforms it into actionable insights.
 
-## 📌 Descrição do projeto
+It collects product information such as titles, prices, ratings, and availability, then generates clean analytical reports in Excel.
 
-Este projeto é um sistema automatizado em Python que realiza scraping de livros em um site, coleta informações como preço, avaliação e estoque, e gera relatórios analíticos completos em Excel.
+This tool replaces manual browsing and data collection with a fast, automated pipeline that turns web pages into usable business data.
 
-Ele resolve o problema de coleta manual e análise demorada de catálogos, transformando páginas web em dados estruturados e insights rápidos.
+🎯 Problem it solves
 
----
+Businesses often spend hours manually collecting and analyzing online data.
 
-## 🚧 Status do projeto
+This tool automates that process, enabling:
 
-🟢 Finalizado (versão funcional de estudo e portfólio)
+Faster market research
+Automated data collection
+Structured reporting for decision-making
+⚙️ Features
+Automated web scraping across multiple pages
+Data extraction:
+Product title
+Price
+Rating
+Stock availability
+Data cleaning and structuring using Pandas
+Automated insights:
+Average price
+Median price
+Automatic rankings:
+Most expensive items
+Cheapest items
+Highest stock availability
+Best rated items
+Excel report generation with multiple sheets
+Execution logs in terminal
+🧠 Technologies used
+Python
+BeautifulSoup (bs4)
+Requests
+Pandas
+OpenPyXL
+📦 Requirements
+Python 3.10+
+🚀 Installation
+git clone https://github.com/robertob-data/lead-extractor-bot
+cd lead-extractor-bot
 
----
-
-## ⚙️ Funcionalidades
-
-- Coleta automática de livros em múltiplas páginas
-- Extração de:
-  - Título do livro
-  - Preço
-  - Avaliação (estrelas)
-  - Quantidade em estoque
-- Limpeza e estruturação de dados com Pandas
-- Cálculo de métricas:
-  - Preço médio
-  - Preço mediano
-- Rankings automáticos:
-  - Livros mais caros
-  - Livros mais baratos
-  - Maior estoque
-  - Melhores avaliados
-- Geração de relatório em Excel com múltiplas abas
-- Logs de execução no terminal
-
----
-
-## 🧠 Tecnologias utilizadas
-
-- Python
-- BeautifulSoup (bs4)
-- Requests
-- Pandas
-- OpenPyXL
-
----
-
-## 📦 Pré-requisitos
-
-- Python 3.10 ou superior recomendado
-
-## 🚀 Passo a passo de instalação
-
-```bash
-# clonar o repositório
-git clone https://github.com/seu-usuario/seu-repo.git
-
-# entrar na pasta
-cd seu-repo
-
-# criar ambiente virtual (opcional)
 python -m venv venv
+venv\Scripts\activate  # Windows
 
-# ativar ambiente virtual (Windows)
-venv\Scripts\activate
-
-# instalar dependências
 pip install requests beautifulsoup4 pandas openpyxl
-```
-
-## ▶️ Instruções de execução
-
-```bash
+▶️ Usage
 python main.py
-```
+📊 Output example
+📊 SUMMARY REPORT
+📚 ITEMS SCRAPED: 40
+💰 AVERAGE PRICE: £34.52
+📍 MEDIAN PRICE: £29.90
 
-## 📁 Estrutura de arquivos
+🏆 TOP EXPENSIVE ITEMS
+- Product X — £59.99
+- Product Y — £55.20
+👤 Author
 
-```text
-📦 projeto
- ┣ 📜 main.py
- ┣ 📜 scrapper.py
- ┣ 📜 analize_persist.py
-```
-
-## 📊 Exemplo de saída
-
-```text
-📊 RESUMO GERAL
-📚 LIVROS ANALISADOS: 40
-💰 PREÇO MÉDIO: 34.52
-📍 PREÇO MEDIANO: 29.90
-
-🏆 TOP 10 LIVROS MAIS CAROS
-- Livro X — £59.99
-- Livro Y — £55.20
-```
-
-## 📄 Licença
-
-MIT License — uso livre para fins educacionais e pessoais.
-
-## 👤 Autoria
-
-Desenvolvido por Roberto Batista Dias
+Built by Roberto Batista Dias
+Python Developer | Automation & Data Extraction
