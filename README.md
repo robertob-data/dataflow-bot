@@ -1,5 +1,11 @@
+<<<<<<< HEAD
 🕷️ Lead Extractor Bot (DataFlow Automation)
 📌 Overview
+=======
+# 🕷️ 📦 Product-Extractor bot
+
+
+>>>>>>> 60239a06f2760fd16d18765824b648248dd33d00
 
 Lead Extractor Bot is an automated Python tool that extracts structured data from websites and transforms it into actionable insights.
 
@@ -13,6 +19,7 @@ Businesses often spend hours manually collecting and analyzing online data.
 
 This tool automates that process, enabling:
 
+<<<<<<< HEAD
 Faster market research
 Automated data collection
 Structured reporting for decision-making
@@ -46,6 +53,58 @@ Python 3.10+
 git clone https://github.com/robertob-data/lead-extractor-bot
 cd lead-extractor-bot
 
+=======
+🟢 Finalizado
+
+---
+
+## ⚙️ Funcionalidades
+
+- Coleta automática de livros em múltiplas páginas
+- Extração de:
+  - Título do livro
+  - Preço
+  - Avaliação (estrelas)
+  - Quantidade em estoque
+- Limpeza e estruturação de dados com Pandas
+- Cálculo de métricas:
+  - Preço médio
+  - Preço mediano
+- Rankings automáticos:
+  - Livros mais caros
+  - Livros mais baratos
+  - Maior estoque
+  - Melhores avaliados
+- Geração de relatório em Excel com múltiplas abas
+- Logs de execução no terminal
+
+---
+
+## 🧠 Tecnologias utilizadas
+
+- Python
+- BeautifulSoup (bs4)
+- Requests
+- Pandas
+- OpenPyXL
+
+---
+
+## 📦 Pré-requisitos
+
+- Python 3.10 ou superior recomendado
+
+## 🚀 Passo a passo de instalação
+
+```bash
+# clonar o repositório
+git clone https://github.com/robertob-data/-Product-Extractor
+
+# entrar na pasta
+cd -Product-Extractor
+
+# criar ambiente virtual (opcional)
+>>>>>>> 60239a06f2760fd16d18765824b648248dd33d00
 python -m venv venv
 venv\Scripts\activate  # Windows
 
